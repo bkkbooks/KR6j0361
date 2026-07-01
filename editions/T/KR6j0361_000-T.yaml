@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0361/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說彌勒菩薩發願王偈
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1144.xml
+    old_id: T20n1144
+hash: sha256:76e801ba50dc1a5f6acf3d3917153475b130fd40bf37e0d58568097c0f2ccf96

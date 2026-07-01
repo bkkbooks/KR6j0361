@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0361/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0361/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說彌勒菩薩發願王偈
+  identifiers:
+    krp: KR6j0361
+    cbeta: T20n1144
+    cbeta_old_id: T20n1144
+    authorityid: CA0002181
+    json_key: T1144
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1144.xml
+    old_id: T20n1144
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0361_000-T.yaml, hash: 'sha256:76e801ba50dc1a5f6acf3d3917153475b130fd40bf37e0d58568097c0f2ccf96'}
+  - {seq: 1, filename: KR6j0361_001-T.yaml, hash: 'sha256:af6d591aa7e9e5054e83cc39694dc92c6b53060a3dab20c306e46a46ddd75cf0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0361_000-T.markers.yaml, hash: 'sha256:f1c5a87ddf71c05266f6c58ae4e53b51b363ec45a658b32cc1f99171e5c01d02'}
+  - {seq: 1, role: markers, filename: assets/KR6j0361_001-T.markers.yaml, hash: 'sha256:a523f0b887ddf1ca9b96c69118f4311e7bafd0701565392dded18910f9f368d3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0361_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 883
+  label: 佛說彌勒菩薩發願王偈
+  type: juan
+  level: 1
+hash: sha256:6b0f0006926efbf5daf11668404def609d1321d2f9c4032ff083cdc77a676c65
