@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0361_000.yaml, hash: 'sha256:76e801ba50dc1a5f6acf3d3917153475b130fd40bf37e0d58568097c0f2ccf96'}
-  - {seq: 1, filename: KR6j0361_001.yaml, hash: 'sha256:3720c3f7cf50a5de55d059272b979c9c19fb9bf14406bedcd5d1d78d72c5e1da'}
+  - {seq: 1, filename: KR6j0361_001.yaml, hash: 'sha256:af6d591aa7e9e5054e83cc39694dc92c6b53060a3dab20c306e46a46ddd75cf0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0361_001.markers.yaml, hash: 'sha256:a711b55d7515c5c8316236a7cb08192cf2ebf7653e2529353938dd86be3c4c49'}
+  - {seq: 0, role: markers, filename: assets/KR6j0361_000.markers.yaml, hash: 'sha256:c10c6e0190b34b6d6bf68773dc804f6eca94c12a1b2cc41ab4a893079813c2ee'}
+  - {seq: 1, role: markers, filename: assets/KR6j0361_001.markers.yaml, hash: 'sha256:19b7d3bfefd1ae472422987f9d77d4cf0c40177e96ad686b5810b09025195a58'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 佛說彌勒菩薩發願王偈
   type: juan
   level: 1
-hash: sha256:68b25d816ac5256b6debd471cae22188c7e8c2d9abde3ecb1e1f7936b1c9680d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b488400b0d9e5ccd43b9e648b6b1edd3c42a250fe8056827fdf65ef8bb6cacef
 editions:
 - short: T
