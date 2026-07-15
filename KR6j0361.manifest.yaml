@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0361/v1
 canonical_location: https://kanripo.org/bkk/KR6j0361/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說彌勒菩薩發願王偈
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0361_000.yaml, hash: 'sha256:76e801ba50dc1a5f6acf3d3917153475b130fd40bf37e0d58568097c0f2ccf96'}
-  - {seq: 1, filename: KR6j0361_001.yaml, hash: 'sha256:af6d591aa7e9e5054e83cc39694dc92c6b53060a3dab20c306e46a46ddd75cf0'}
+  - {seq: 1, filename: KR6j0361_001.yaml, hash: 'sha256:9790b926d9e55ecf8a1c95ca7b76997bd7d14564d4aaf1f74fb190bf38b42ee9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0361_000.markers.yaml, hash: 'sha256:c10c6e0190b34b6d6bf68773dc804f6eca94c12a1b2cc41ab4a893079813c2ee'}
-  - {seq: 1, role: markers, filename: assets/KR6j0361_001.markers.yaml, hash: 'sha256:19b7d3bfefd1ae472422987f9d77d4cf0c40177e96ad686b5810b09025195a58'}
+  - {seq: 1, role: markers, filename: assets/KR6j0361_001.markers.yaml, hash: 'sha256:25b733c0df7364d461955270c13f0b8194bcc34df3776918eb6ee60638db7e01'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 佛說彌勒菩薩發願王偈
   type: juan
   level: 1
-hash: sha256:b488400b0d9e5ccd43b9e648b6b1edd3c42a250fe8056827fdf65ef8bb6cacef
+hash: sha256:51e5eb3599d58949613a264baab175aac2c1a2fb60de52547c2827d81f5d0803
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
